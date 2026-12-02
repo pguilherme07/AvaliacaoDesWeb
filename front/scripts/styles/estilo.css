@@ -1,0 +1,47 @@
+body { background-color: #f0f0f0;
+    font-family: Arial, sans-serif; margin: 0; padding: 0; }
+
+
+    .principal {
+        width: 750px;        background-color: white;
+        margin: 30px auto;
+        padding: 20px;
+
+    }
+
+    h1 { margin-bottom: 5px
+    
+    }
+p { margin-buttom: 10px; 
+
+}
+
+input, select {
+    width: 100%;
+    padding: 7 px;
+
+}
+
+input, select {
+    widht: 95%;
+    padding: 7px;
+
+}
+
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse:collapse;
+
+}
+
+td, th {
+    border: 1px solid gray;
+    padding: 8px;
+}
+
+th {
+    background-color: darkgray;
+    color: white;
+}
